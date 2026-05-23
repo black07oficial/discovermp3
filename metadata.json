@@ -1,0 +1,6 @@
+{
+  "name": "Discover MP3",
+  "description": "A beautiful high-fidelity MP3 music player with Discover and Now Playing screens.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
