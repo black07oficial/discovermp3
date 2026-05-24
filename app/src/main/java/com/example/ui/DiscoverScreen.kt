@@ -765,7 +765,7 @@ fun DiscoverScreen(
                             Column(
                                 modifier = Modifier
                                     .fillMaxWidth()
-                                    .maxHeight(180.dp)
+                                    .heightIn(max = 180.dp)
                                     .verticalScroll(rememberScrollState()),
                                 verticalArrangement = Arrangement.spacedBy(8.dp)
                             ) {
